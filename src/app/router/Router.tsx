@@ -14,6 +14,8 @@ import AdminEducationExperiencesPage from "@/presentation/pages/AdminPages/Admin
 import ForgotPasswordPage from "@/presentation/pages/ForgotPasswordPage/ForgotPasswordPage";
 import ResetPasswordPage from "@/presentation/pages/ResetPasswordPage/ResetPasswordPage";
 import SubscriptionTypePage from "@/presentation/pages/AdminPages/SubscriptionTypesPage/SubscriptionTypePage";
+import { AdminDoctorsPage } from "@/presentation/pages/AdminPages/AdminDoctorsPage/AdminDoctorsPage";
+import { AdminDoctorPage } from "@/presentation/pages/AdminPages/AdminDoctorPage/AdminDoctorPage";
 
 export const router = createBrowserRouter([
     {
@@ -67,6 +69,22 @@ export const router = createBrowserRouter([
                 element: (
                     <RoleRoute allowedRoles={["Admin"]}>
                         <SubscriptionTypePage />
+                    </RoleRoute>
+                ),
+            },
+            {
+                path: "admin/doctors",
+                element: (
+                    <RoleRoute allowedRoles={["Admin"]}>
+                        <AdminDoctorsPage />
+                    </RoleRoute>
+                ),
+            },
+            {
+                path: "admin/doctor/:slug",
+                element: (
+                    <RoleRoute allowedRoles={["Admin"]}>
+                        <AdminDoctorPage />
                     </RoleRoute>
                 ),
             },

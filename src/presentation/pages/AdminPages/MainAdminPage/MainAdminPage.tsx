@@ -29,6 +29,12 @@ export default function MainAdminPage() {
                 >
                     Administrar planes de suscripción 
                 </NavLink>
+                <NavLink
+                    to="/admin/doctors"
+                    className="block bg-emerald-400 text-white px-6 py-3 rounded-md hover:bg-emerald-700 transition-colors text-lg font-medium"
+                >
+                    Administrar Doctores
+                </NavLink>
             </div>
         </div>
     );

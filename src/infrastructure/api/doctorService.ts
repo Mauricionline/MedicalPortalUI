@@ -18,6 +18,7 @@ import { RemoveDoctorServiceResource } from "@/domain/doctorService/Resources/Re
 import { CreateDoctorLanguageResource } from "@/domain/doctorLanguage/Resources/CreateDoctorLanguageResource";
 import { RemoveDoctorLanguageResource } from "@/domain/doctorLanguage/Resources/RemoveDoctorLanguageResource";
 import { UpdateDoctorProfilePictureResource } from '@/domain/doctor/Resources/UpdateDoctorProfilePictureResource';
+import { AdminDoctorResponse } from '@/domain/doctor/Responses/AdminDoctorResponse';
 
 export const doctorService = {
 
@@ -157,6 +158,16 @@ export const doctorService = {
         data: UpdateDoctorProfilePictureResource
     ): Promise<ApiResponse<FullDoctorResponse>> => {
         const response = await api.patch('/doctor/updateProfilePicture', data);
+        return response.data;
+    },
+
+    getAllDoctors: async (): Promise<ApiResponse<DoctorListResponse[]>> => {
+        const response = await api.get('/doctor/admin/list-all-doctors');
+        return response.data;
+    },
+
+    adminGetBySlug: async (slug: string): Promise<ApiResponse<AdminDoctorResponse>> => {
+        const response = await api.get(`/doctor/admin/doctor/${slug}`);
         return response.data;
     },
 

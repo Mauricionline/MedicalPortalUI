@@ -9,7 +9,7 @@ import { addDoctorSubscriptionUseCase } from "@/domain/doctorSubscription/useCas
 import { ChangeSubscriptionStatusModal } from "./ChangeSubscriptionStatusModal";
 import { DoctorSubscriptionStatusResponse } from "@/domain/doctorSubscriptionStatus/Responses/DoctorSubscriptionStatusResponse";
 import { getDoctorSubscriptionStatusUseCase } from "@/domain/doctorSubscriptionStatus/useCases/getDoctorSubscriptionStatusUseCase";
-import { updateDoctorSubscriptionStatusUseCase } from "@/domain/doctorSubscription/useCases/UpdateDoctorSubscriptionStatusUseCase";
+import { updateDoctorSubscriptionStatusUseCase } from "@/domain/doctorSubscription/useCases/updateDoctorSubscriptionStatusUseCase";
 
 type Props = {
     doctor: AdminDoctorResponse;
